@@ -1,0 +1,936 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+}
+:root {
+  --btn-color: #06c167;
+  --text-color: #1d1d1f;
+}
+header {
+  background-color: #f3fcf7;
+  padding: 0 10%;
+}
+.log {
+  color: var(--btn-color);
+  font-size: 35px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10000;
+}
+nav ul {
+  display: flex;
+}
+nav ul li {
+  padding: 5px 13px;
+}
+nav ul li a {
+  color: var(--text-color);
+  font-size: 20px;
+  transition: all 0.5s;
+}
+nav ul li a:hover {
+  color: var(--btn-color);
+  border-bottom: 1px dotted var(--btn-color);
+}
+.nav-mobile-icon {
+  width: 40px;
+  height: 50px;
+}
+.mobile-icon {
+  border-bottom: 5px solid #333333ca;
+  padding: 2px;
+  opacity: 0;
+  visibility: hidden;
+}
+/* hero-section start here */
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  height: 20%;
+}
+.hero-text {
+  padding: 70px 0;
+  width: 50%;
+}
+.hero-text h1 {
+  font-size: 5rem;
+}
+.hero-text > p {
+  padding: 2rem 0;
+}
+.hero-text > button {
+  display: flex;
+  align-items: center;
+  padding: 20px 40px;
+  color: white;
+  background: var(--btn-color);
+  border: none;
+}
+.hero-text > button > p {
+  margin-right: 20px;
+}
+.hero-img {
+  position: relative;
+  padding-top: 30px;
+  height: 300px;
+}
+.hero-img .message1 {
+  display: flex;
+  justify-content: space-between;
+  width: 200px;
+  background: #f1f1f1;
+  padding: 15px 10px;
+  border-radius: 50px;
+  position: absolute;
+  top: 90%;
+  left: -10%;
+}
+.message1 p {
+  margin-right: 4px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: bold;
+}
+.message1 .icon-star {
+  color: var(--btn-color);
+  font-size: 13px;
+}
+.message2 {
+  display: flex;
+  justify-content: space-between;
+  width: 200px;
+  background: #f1f1f1;
+  padding: 10px;
+  border-radius: 50px;
+  position: absolute;
+  top: 70%;
+  right: -10%;
+}
+.message2 > img {
+  width: 30px;
+  border-radius: 50%;
+}
+.message2 > p {
+  padding-top: 4px;
+  font-size: 13px;
+  font-weight: bold;
+}
+.hero-img .hero-img-logo {
+  position: absolute;
+  bottom: -130%;
+  right: -10px;
+}
+/* logoipsum-head************** */
+.logoipsum-head {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 3% 10%;
+  margin: 0 auto;
+}
+.single-logoipsum {
+  display: flex;
+  align-items: center;
+  padding: 20px 40px;
+}
+.single-logoipsum > p {
+  margin-left: 30px;
+  padding-left: 10px;
+  font-size: 1.7rem;
+}
+
+/* special offer card*************** */
+.spcial-offer-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 2px solid whitesmoke;
+  border-bottom: 2px solid whitesmoke;
+  padding: 60px 0;
+  margin: 0 10%;
+}
+.spcial-offer-header .card {
+  display: flex;
+}
+.card-text {
+  padding: 0 30px;
+}
+.card-text > h4 {
+  color: #1d1d1fd6;
+  font-size: 1.5rem;
+  font-weight: 200;
+}
+.card-text > p {
+  color: #1d1d1fa9;
+  font-weight: 500;
+}
+
+/* The More Healthy Food The Better */
+.healthy-food-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10%;
+  margin: 100px auto;
+}
+.food-img {
+  padding: 0 35px 60px 35px;
+  background: #f3fafb;
+}
+.food-img > img {
+  height: 500px;
+}
+.food-image-text {
+  padding-right: 3rem;
+}
+.food-image-text h5 {
+  color: #1d1d1fe6;
+  font-weight: 500;
+}
+.food-image-text > h2 {
+  font-size: 4rem;
+  color: var(--text-color);
+  font-weight: 500;
+}
+.food-image-text > ul > li {
+  display: flex;
+  margin: 20px auto;
+}
+.food-image-text > ul > li > img {
+  margin-right: 20px;
+}
+
+/* Veggie Food Goes On And Always On */
+.veggie-food-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10%;
+  margin: 100px auto;
+}
+.veggie-food-text > h5 {
+  color: #1d1d1fe6;
+  font-weight: 500;
+}
+.veggie-food-text > h2 {
+  font-size: 4rem;
+  color: var(--text-color);
+  font-weight: 500;
+}
+.veggie-food-text > button {
+  display: flex;
+  align-items: center;
+  padding: 20px 40px;
+  color: white;
+  background: var(--btn-color);
+  border: none;
+}
+.veggie-food-text > button > p {
+  margin-right: 20px;
+}
+.veggie-food-number {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 30px 0;
+}
+.food-number-card {
+  margin: 0 20px;
+}
+.food-number-card > h3 {
+  color: var(--btn-color);
+  font-size: 3rem;
+  font-weight: 500;
+}
+.food-number-card > p {
+  color: #1d1d1fb0;
+}
+.veggie-food-img {
+  padding: 0 0 60px 60px;
+  background: #f3fafb;
+}
+.veggie-food-img > img {
+  height: 500px;
+}
+/* variety-food-header scetion here***************** */
+.variety-food-header {
+  text-align: center;
+  margin: 0 10%;
+  padding: 30px 0;
+}
+.variety-food-header > h5 {
+  padding: 10px 0;
+  font-weight: 500;
+}
+.variety-food-header > h2 {
+  font-size: 4rem;
+  padding-bottom: 60px;
+  font-weight: 500;
+  color: var(--text-color);
+}
+.variety-foods {
+  display: flex;
+  flex-wrap: wrap;
+  flex: 50%;
+  justify-content: space-between;
+}
+.variety-food-items {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex: 50%;
+  height: 400px;
+  background: #f3fcf7;
+  align-items: center;
+}
+.variety-food-img {
+  width: 100%;
+  height: 100%;
+}
+.variety-food-img > img {
+  width: 100%;
+  height: 100%;
+}
+.variety-food-text {
+  width: 80%;
+  height: 100%;
+  text-align: left;
+  padding: 10%;
+  border: 2px solid var(--btn-color);
+}
+.variety-food-text > h3 {
+  font-size: 2rem;
+  color: var(--text-color);
+  font-weight: 500;
+}
+.variety-food-text > p {
+  font-size: 1rem;
+  margin: 30px 0;
+}
+.variety-food-text button {
+  display: flex;
+  align-items: center;
+  padding: 15px 30px;
+  color: var(--btn-color);
+  background: #e6f9f0;
+  border: none;
+}
+.variety-food-text > button > p {
+  margin-right: 20px;
+  font-weight: 600;
+}
+/* popular-product-header link here */
+.popular-product-header {
+  text-align: left;
+  margin: 0 10%;
+  padding: 8% 0;
+}
+.popular-product-header > h5 {
+  padding: 10px 0;
+  font-weight: 500;
+}
+.popular-product-header > h2 {
+  font-size: 4rem;
+  padding-bottom: 60px;
+  font-weight: 500;
+  color: var(--text-color);
+}
+.popular-product-list {
+  display: flex;
+  justify-content: space-between;
+}
+.popular-product-item {
+  border: 3px solid #cfcfcf;
+  padding: 4%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: var(--btn-color);
+}
+.popular-product-item > img {
+  width: 120%;
+}
+.popular-product-item > p {
+  padding: 20px 0;
+  color: var(--text-color);
+  font-size: 20px;
+  font-weight: 400;
+}
+.popular-product-item > button {
+  display: flex;
+  align-items: center;
+  padding: 25px 30px;
+  color: var(--btn-color);
+  background: none;
+  border: 2px solid var(--btn-color);
+  margin-top: 30px;
+  font-size: 1.2rem;
+}
+.popular-product-item > h3 {
+  font-weight: 200;
+  font-size: 1.5rem;
+}
+.popular-product-item > h3 > span {
+  margin-right: 10px;
+  text-decoration: line-through;
+  color: #cfcfcf;
+  font-weight: 700;
+}
+.popular-product-item > button > p {
+  margin-right: 20px;
+  font-weight: 600;
+}
+/* to-try-header */
+.to-try-header {
+  padding: 30px 10%;
+  margin: 20px auto;
+  text-align: center;
+  position: relative;
+}
+.to-try-header > img {
+  width: 100%;
+}
+.to-try-text {
+  position: absolute;
+  text-align: center;
+  margin: 0 auto;
+  width: 80%;
+  top: 28%;
+  padding: 0 10%;
+}
+.to-try-text > h2 {
+  font-size: 3.6rem;
+  color: white;
+}
+.to-try-text > button {
+  display: flex;
+  align-items: center;
+  padding: 20px 35px;
+  color: white;
+  background: var(--btn-color);
+  border: none;
+  margin-left: 40%;
+  margin-top: 20px;
+}
+.to-try-text > button > p {
+  margin-right: 20px;
+}
+/* footer section here ********************/
+footer {
+  padding: 30px 10%;
+  text-align: center;
+}
+.footer-text-list {
+  display: grid;
+  grid-template-columns: 25% 10% 10% 20%;
+  column-gap: 10%;
+}
+.about-us,
+.company,
+.foodies,
+.get-in-touch {
+  text-align: left;
+}
+.foodies > h2 {
+  color: var(--btn-color);
+  margin-bottom: 15px;
+}
+.foodies > p {
+  padding: 30px 0;
+}
+.footer-icon > i {
+  margin: 0 10px;
+  cursor: pointer;
+}
+.about-us > h3 {
+  margin-bottom: 30px;
+}
+.about-us ul li {
+  padding: 5px 0;
+}
+.company > h3 {
+  margin-bottom: 30px;
+}
+.company ul li {
+  padding: 5px 0;
+}
+.get-in-touch > h3 {
+  margin-bottom: 15px;
+}
+.get-in-touch > p {
+  padding: 20px 0;
+}
+.get-in-touch .email {
+  width: 60%;
+  text-align: left;
+  padding: 10px 10px;
+  color: #333333c3;
+  border: none;
+  margin-right: 8px;
+}
+.get-in-touch .subs {
+  padding: 10px 15px;
+  border: none;
+  background: var(--btn-color);
+  color: white;
+  cursor: pointer;
+}
+footer > h4 {
+  padding-top: 60px;
+  color: #333333d7;
+  font-weight: 400;
+  font-size: 1.2rem;
+}
+
+/* ************************************************************************************************** */
+
+/* mobile device */
+@media (max-width: 600px) {
+  body {
+    display: block;
+    justify-content: center;
+    text-align: center;
+    border: 1px solid red;
+  }
+  nav ul {
+    opacity: 0;
+    visibility: hidden;
+  }
+  nav {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+  }
+  .link-lists {
+    position: absolute;
+    left: 410px;
+    bottom: 10px;
+  }
+  .mobile-icon {
+    opacity: 1;
+    visibility: visible;
+  }
+  .hero-section {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: center;
+  }
+  .hero-text {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+  .hero-text h1 {
+    font-size: 5rem;
+    text-align: center;
+  }
+  .hero-text > button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin: 0 auto;
+  }
+  .hero-img > img {
+    width: 100%;
+  }
+  .hero-img .message1 {
+    top: 167%;
+    left: 15%;
+    width: 70%;
+    padding: 20px 20px;
+    z-index: 22;
+  }
+  .hero-img .message2 {
+    top: 193%;
+    left: 15%;
+    width: 70%;
+    padding: 20px 20px;
+    z-index: 22;
+  }
+  .message1 > p {
+    font-size: 1.2rem;
+  }
+  .message1 > i {
+    font-size: 2rem;
+  }
+  .message2 > p {
+    font-size: 1.2rem;
+  }
+  .message2 > img {
+    width: 2.6rem;
+  }
+  .hero-img .hero-img-logo {
+    position: absolute;
+    top: 150%;
+    right: -10px;
+  }
+  .logoipsum-head {
+    margin-top: 400px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    color: #3333337e;
+  }
+  .single-logoipsum {
+    display: flex;
+    align-items: center;
+    padding: 20px 20px;
+  }
+  .single-logoipsum > p {
+    margin-left: 15px;
+    padding-left: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+  .spcial-offer-header {
+    width: 93%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 2px solid whitesmoke;
+    border-bottom: 2px solid whitesmoke;
+    margin: 0 auto;
+  }
+  .spcial-offer-header .card {
+    display: block;
+    margin: 40px 0;
+  }
+  .healthy-food-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10%;
+  }
+  .food-img {
+    width: 100%;
+    height: 500px;
+    background: #f3fafb;
+    position: relative;
+  }
+  .food-img > img {
+    height: 500px;
+    width: 85%;
+    position: absolute;
+    top: -10%;
+    left: 8%;
+  }
+  .food-image-text {
+    padding-right: 0;
+    width: 100%;
+  }
+  .food-image-text h5 {
+    color: #1d1d1fe6;
+    font-weight: 500;
+    font-size: 30px;
+    padding: 10px 0;
+  }
+  .food-image-text > h2 {
+    font-size: 3rem;
+    width: 100%;
+    color: var(--text-color);
+    font-weight: 500;
+    padding: 20px 0;
+  }
+  .food-image-text > ul > li {
+    display: flex;
+    margin: 20px auto;
+    font-size: 25px;
+  }
+  .food-image-text > ul > li > img {
+    margin-right: 34px;
+    width: 2rem;
+  }
+
+  /* Veggie Food Goes On And Always On */
+  .veggie-food-header {
+    display: block;
+    justify-content: center;
+    padding: 0 10%;
+    margin: 30% auto;
+    position: relative;
+  }
+  .veggie-food-text {
+    display: block;
+    justify-content: center;
+    padding-top: 120%;
+  }
+  .veggie-food-text > h5 {
+    color: #1d1d1fe6;
+    font-weight: 500;
+    font-size: 35px;
+  }
+  .veggie-food-text > h2 {
+    font-size: 3rem;
+    width: 100%;
+    color: var(--text-color);
+    font-weight: 500;
+    padding: 20px 0;
+  }
+  .veggie-food-text > button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 40px;
+    color: white;
+    background: var(--btn-color);
+    border: none;
+    width: 100%;
+    margin-top: 20%;
+  }
+  .veggie-food-text > button > p {
+    margin-right: 20px;
+  }
+  .veggie-food-number {
+    display: block;
+    align-items: center;
+    justify-content: space-between;
+    margin: 30px 0;
+  }
+  .food-number-card {
+    margin: 40px 0;
+  }
+  .food-number-card > h3 {
+    color: var(--btn-color);
+    font-size: 5rem;
+    font-weight: 500;
+  }
+  .food-number-card > p {
+    color: #1d1d1fb0;
+    font-size: 2rem;
+  }
+  .veggie-food-img {
+    width: 80%;
+    height: 500px;
+    background: #f3fafb;
+    position: absolute;
+    top: 0%;
+  }
+  .veggie-food-img > img {
+    height: 500px;
+    width: 85%;
+    position: absolute;
+    top: -11%;
+    left: 7%;
+  }
+  /* varety-foods section here************************ */
+  .variety-foods {
+    display: block;
+  }
+  .variety-food-items {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-bottom: 80%;
+  }
+  .variety-food-text {
+    width: 100%;
+    text-align: left;
+    padding: 10%;
+    border: 1px solid var(--btn-color);
+  }
+  #reverse1 {
+    display: flex;
+    margin-top: 168%;
+    flex-wrap: wrap-reverse;
+  }
+  #reverse2 {
+    display: flex;
+    flex-wrap: wrap-reverse;
+  }
+  /* popular-product-list */
+  .popular-product-header {
+    text-align: center;
+  }
+  .popular-product-header > h5 {
+    font-size: 1.2rem;
+  }
+  .popular-product-list {
+    display: block;
+  }
+  .popular-product-item {
+    margin-top: 20px;
+  }
+  .popular-product-item > img {
+    width: 80%;
+  }
+  /* .to-try-text********************* */
+  .to-try-header {
+    width: 100%;
+    padding: 0;
+    padding-top: 40px;
+    text-align: center;
+    margin: 0 auto;
+  }
+  .to-try-text {
+    text-align: center;
+    margin-left: 10%;
+    padding-bottom: 20px;
+  }
+  .to-try-text > h2 {
+    font-size: 1.6rem;
+    color: white;
+    margin: 0 auto;
+  }
+  .to-try-text > button {
+    display: flex;
+    justify-content: center;
+    padding: 10px 20px;
+    width: 100%;
+    margin-left: 1%;
+  }
+  /* footer-text-list */
+  .footer-text-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+  }
+  .foodies {
+    text-align: center;
+  }
+  .get-in-touch {
+    text-align: center;
+    margin-top: 30px;
+    padding-bottom: 30px;
+  }
+  .about-us,
+  .company {
+    margin-top: 40px;
+  }
+  .footer-icon {
+    display: block;
+  }
+  .footer-icon > button {
+    width: 100%;
+  }
+  .get-in-touch .email {
+    width: 100%;
+    margin: 20px auto;
+  }
+}
+@media (max-width: 503px) {
+  nav {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+  }
+  .link-lists {
+    position: absolute;
+    left: 330px;
+    bottom: 10px;
+  }
+  .hero-img .message1 {
+    top: 152%;
+    left: 15%;
+    width: 70%;
+    padding: 10px 10px;
+    z-index: 22;
+  }
+  .hero-img .message2 {
+    top: 173%;
+    left: 15%;
+    width: 70%;
+    height: 47px;
+    padding: 10px 10px;
+  }
+  .message1 p {
+    font-size: 1rem;
+    font-weight: bold;
+  }
+  .message2 p {
+    font-size: 1rem;
+    font-weight: bold;
+  }
+  .logoipsum-head {
+    display: inline-block;
+  }
+  .spcial-offer-header {
+    display: block;
+  }
+  .food-image-text > ul > li {
+    font-size: 1rem;
+  }
+  .food-image-text > ul > li > img {
+    width: 20px;
+    height: 20px;
+  }
+  .to-try-text > h2 {
+    font-size: 1.2rem;
+  }
+  .to-try-text > button {
+    padding: 8px 10px;
+  }
+}
+@media (max-width: 417px) {
+  nav {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+  }
+  .link-lists {
+    position: absolute;
+    left: 290px;
+    bottom: 10px;
+  }
+  .hero-img .message1 {
+    top: 167%;
+    left: 2%;
+    width: 100%;
+    padding: 20px 20px;
+    z-index: 22;
+  }
+  .hero-img .message2 {
+    top: 193%;
+    left: 2%;
+    width: 100%;
+    height: 65px;
+    padding: 20px 20px;
+    z-index: 22;
+  }
+  .veggie-food-text {
+    padding-top: 170%;
+  }
+  .variety-food-items {
+    margin-bottom: 121%;
+  }
+  #reverse1 {
+    margin-top: 242%;
+  }
+  .to-try-text > h2 {
+    font-size: 1rem;
+  }
+  .to-try-text > button {
+    padding: 5px 10px;
+  }
+}
+@media (min-width: 1394px) {
+  .single-logoipsum > p {
+    font-size: .9rem;
+  }
+}
+@media (min-width: 1636px) {
+  .single-logoipsum > p {
+    font-size: 1.5rem;
+  }
+  
+}
